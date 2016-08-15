@@ -1,0 +1,2 @@
+- http://codereview.stackexchange.com/questions/91693/commandbus-with-handlers-observers
+- http://stackoverflow.com/questions/30739865/command-bus-dispatcher-and-handler-registration-without-dependency-injection
